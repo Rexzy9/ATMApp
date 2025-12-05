@@ -17,7 +17,7 @@ namespace ATMApp.UI
             {
                 if (true)
                     Console.WriteLine(prompt);
-                isPrompt = false;
+               
 
                 ConsoleKeyInfo inputKey = Console.ReadKey(true);
 
